@@ -74,6 +74,66 @@ dl.facts{display:grid;grid-template-columns:max-content 1fr;gap:.4rem 1.25rem;ma
 dl.facts dt{font-weight:700}dl.facts dd{margin:0}
 @media (max-width:34rem){dl.facts{grid-template-columns:1fr}}
 footer{max-width:64rem;margin:0 auto;padding:2rem 1.25rem 3rem;color:var(--muted);border-top:1px solid var(--line);font-size:.875rem;line-height:1.5}
+
+/* Mobile layout improvements */
+@media (max-width:40rem){
+  .brand{
+    padding:.65rem 1rem .35rem;
+    gap:.65rem;
+    flex-wrap:wrap;
+  }
+  .brand img{height:2.1rem;max-width:38vw;object-fit:contain}
+  .sep{height:1.7rem}
+  nav ul{
+    padding:.55rem 1rem .8rem;
+    gap:.35rem .9rem;
+    align-items:center;
+  }
+  nav li{min-width:0}
+  nav a{
+    display:inline-block;
+    padding:.35rem 0;
+    font-size:.92rem;
+    line-height:1.3;
+  }
+  nav .tg{
+    margin-left:0;
+    flex-basis:100%;
+    padding-top:.35rem;
+  }
+  #theme{width:100%;min-height:2.7rem}
+  main{padding:0 1rem}
+  .view{padding:2rem 0 2.75rem}
+  h1{font-size:clamp(2rem,9vw,2.8rem);line-height:1.08}
+  h2{font-size:clamp(1.5rem,6.5vw,1.9rem)}
+  h3{font-size:1.15rem;margin-top:1.8rem}
+  .lead{font-size:1.1rem}
+  .btns{display:grid;grid-template-columns:1fr;gap:.65rem}
+  .btn{text-align:center;padding:.8rem 1rem}
+  .path{grid-template-columns:1fr;margin-top:2rem}
+  .path li{padding:1.1rem 0 1.1rem 1.8rem}
+  .path li::before{top:1.15rem;left:0}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:1.8rem}
+  .stats li{padding:.85rem .65rem .85rem 0}
+  .stats strong{font-size:1.7rem}
+  .imgs{grid-template-columns:1fr}
+  .ph{min-height:7rem;padding:1rem}
+  .tablewrap{margin:.85rem -0.15rem}
+  table{min-width:30rem;font-size:.92rem}
+  th,td{padding:.55rem .6rem}
+  footer{padding:1.5rem 1rem 2rem}
+}
+@media (max-width:22rem){
+  .brand{gap:.45rem}
+  .brand img{height:1.8rem;max-width:35vw}
+  nav ul{gap:.25rem .7rem}
+  nav a{font-size:.86rem}
+  main{padding:0 .85rem}
+  .stats{grid-template-columns:1fr 1fr}
+  .stats strong{font-size:1.5rem}
+  dl.facts{gap:.2rem}
+}
+
 </style>
 </head>
 <body>
