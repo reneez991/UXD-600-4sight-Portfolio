@@ -138,6 +138,29 @@ footer{max-width:64rem;margin:0 auto;padding:2rem 1.25rem 3rem;color:var(--muted
   .stats li{padding:.85rem .65rem .85rem 0}
   .stats strong{font-size:1.7rem}
   .imgs{grid-template-columns:1fr}
+
+  /* Design process version selector: make V0–V4 comfortable to tap on phones */
+  [role="tablist"]{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:.5rem;
+    margin:1.1rem 0 0;
+    padding:0 0 .8rem;
+    border-bottom:2px solid var(--alt);
+  }
+  [role="tab"]{
+    min-width:0;
+    width:100%;
+    min-height:3.1rem;
+    padding:.65rem .55rem;
+    border:2px solid var(--line);
+    border-radius:4px;
+    font-size:.9rem;
+    line-height:1.25;
+    text-align:center;
+    overflow-wrap:anywhere;
+  }
+  [role="tab"][aria-selected="true"]{border-color:var(--accent)}
   .ph{min-height:7rem;padding:1rem}
   .tablewrap{margin:.85rem -0.15rem}
   table{min-width:30rem;font-size:.92rem}
@@ -152,6 +175,8 @@ footer{max-width:64rem;margin:0 auto;padding:2rem 1.25rem 3rem;color:var(--muted
   main{padding:0 .85rem}
   .stats{grid-template-columns:1fr 1fr}
   .stats strong{font-size:1.5rem}
+  [role="tablist"]{grid-template-columns:1fr}
+  [role="tab"]{min-height:2.8rem;text-align:left;padding:.7rem .85rem}
   dl.facts{gap:.2rem}
 }
 
