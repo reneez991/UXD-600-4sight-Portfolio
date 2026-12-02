@@ -128,7 +128,7 @@ footer{max-width:64rem;margin:0 auto;padding:2rem 1.25rem 3rem;color:var(--muted
   .path li:last-child{padding-bottom:.15rem}
   .path li::before{
     top:.28rem;
-    left:-2.18rem;
+    left:calc(-1.95rem - 1px);
     width:1rem;
     height:1rem;
     box-shadow:0 0 0 4px var(--bg);
@@ -179,6 +179,7 @@ footer{max-width:64rem;margin:0 auto;padding:2rem 1.25rem 3rem;color:var(--muted
   [role="tab"]{min-height:2.8rem;text-align:left;padding:.7rem .85rem}
   dl.facts{gap:.2rem}
 }
+main:focus{outline:none}
 
 </style>
 </head>
@@ -195,13 +196,13 @@ footer{max-width:64rem;margin:0 auto;padding:2rem 1.25rem 3rem;color:var(--muted
 <li class="tg"><button type="button" id="theme">Dark mode</button></li>
 </ul></nav>
 </header>
-<main id="main">
+<main id="main" tabindex="-1">
 
 <!-- ============ PAGE 1: HOME ============ -->
 <section class="view" id="view-home" data-title="Home" aria-labelledby="h-home">
 <h1 id="h-home" tabindex="-1">Removing Friction for Social Connection</h1>
 <p class="lead">Evidence-based layout recommendations for the Laurier Brantford YMCA esports space, tested in a walkable VR prototype.</p>
-<p class="meta">Team 4sight · UX 600 Human Centred Design · Abraar Diya Momin Renee · Laurier Brantford YMCA · Prof: John Muñoz · December 3, 2026</p>
+<p class="meta">Team 4sight · UX 600 Human Centred Design · Abraar, Diya, Momin, Renee · Client: Laurier Brantford YMCA · Instructor: John Muñoz · Version: <span class="todo">[final version]</span> · December 3, 2026</p>
 <div class="btns">
 <a class="btn primary" href="#" id="proto-link">Open the VR prototype <span class="todo">[add link]</span></a>
 <a class="btn" href="#solution">See the final solution</a>
@@ -246,7 +247,7 @@ footer{max-width:64rem;margin:0 auto;padding:2rem 1.25rem 3rem;color:var(--muted
 <thead><tr><th scope="col">Round</th><th scope="col">Prototype</th><th scope="col">Method and tasks</th><th scope="col">Participants</th></tr></thead>
 <tbody>
 <tr><th scope="row">1</th><td>V0: paper furniture sandbox</td><td>Participants arranged furniture to build an open, welcoming game space</td><td>7, aged 18–24</td></tr>
-<tr><th scope="row">2</th><td>V2: low-fidelity 3D model, first-person tour and top-down view</td><td>Semi-structured interviews, seat preference test, wayfinding test</td><td>7 different people, aged 18–24</td></tr>
+<tr><th scope="row">2</th><td>V2: draft 3D model, first-person tour and top-down view</td><td>Semi-structured interviews, seat preference test, wayfinding test</td><td>7 different people, aged 18–24</td></tr>
 <tr><th scope="row">3</th><td>V4: VR with more interactions and the full user flow</td><td>Interaction testing. Planned tasks: look from outside and decide; choose a seat alone; choose a seat with a friend <span class="todo">[confirm tasks]</span></td><td><span class="todo">[n = __]</span></td></tr>
 </tbody></table></div>
 
@@ -270,7 +271,7 @@ footer{max-width:64rem;margin:0 auto;padding:2rem 1.25rem 3rem;color:var(--muted
 </ul>
 </section>
 
-<!-- ============ PAGE 3: DESIGN PROCESS (tabs v1-v4) ============ -->
+<!-- ============ PAGE 3: DESIGN PROCESS (tabs V0-V4) ============ -->
 <section class="view" id="view-process" data-title="Design process" aria-labelledby="h-process">
 <h2 id="h-process" tabindex="-1">Design process</h2>
 <p>Five versions, V0 to V4. Each was tested or reviewed before the next, and V4 leads to the final solution. Choose a version to see its images, evidence and changes.</p>
@@ -278,7 +279,7 @@ footer{max-width:64rem;margin:0 auto;padding:2rem 1.25rem 3rem;color:var(--muted
 <div role="tablist" aria-label="Prototype versions">
 <button role="tab" id="tab-v0" aria-controls="panel-v0" aria-selected="true">V0 Paper sandbox</button>
 <button role="tab" id="tab-v1" aria-controls="panel-v1" aria-selected="false" tabindex="-1">V1 Cardboard model</button>
-<button role="tab" id="tab-v2" aria-controls="panel-v2" aria-selected="false" tabindex="-1">V2 3D model</button>
+<button role="tab" id="tab-v2" aria-controls="panel-v2" aria-selected="false" tabindex="-1">V2 Draft 3D model</button>
 <button role="tab" id="tab-v3" aria-controls="panel-v3" aria-selected="false" tabindex="-1">V3 3D model and VR</button>
 <button role="tab" id="tab-v4" aria-controls="panel-v4" aria-selected="false" tabindex="-1">V4 Final version</button>
 </div>
@@ -312,8 +313,8 @@ footer{max-width:64rem;margin:0 auto;padding:2rem 1.25rem 3rem;color:var(--muted
 <h4>What changed</h4><p>That feedback shaped V2, where we updated the layout.</p>
 </div>
 <div role="tabpanel" id="panel-v2" aria-labelledby="tab-v2" hidden>
-<h3>V2: 3D model (mid-fidelity prototype)</h3>
-<dl class="facts"><dt>Date</dt><dd><span class="todo">[date]</span></dd><dt>Purpose</dt><dd>Get further feedback and research before mid-fidelity</dd><dt>Participants</dt><dd>7 different people, aged 18–24</dd><dt>Methods</dt><dd>Semi-structured interviews, seat preference test, wayfinding test</dd><dt>Views shown</dt><dd>First-person tour video and top-down view</dd></dl>
+<h3>V2: Draft 3D model (before mid-fidelity)</h3>
+<dl class="facts"><dt>Date</dt><dd><span class="todo">[date]</span></dd><dt>Purpose</dt><dd>Get further feedback and research before building the mid-fidelity prototype</dd><dt>Participants</dt><dd>7 different people, aged 18–24</dd><dt>Methods</dt><dd>Semi-structured interviews, seat preference test, wayfinding test</dd><dt>Views shown</dt><dd>First-person tour video and top-down view</dd></dl>
 <div class="imgs">
 <!-- PLACE HERE: first-person tour screenshot or short captioned video (no autoplay; add captions or a transcript). -->
 <div class="ph" role="img" aria-label="Placeholder: first-person tour screenshot or video">First-person tour screenshot or video</div>
@@ -441,6 +442,7 @@ try{var saved=localStorage.getItem('theme');if(saved)root.setAttribute('data-the
 tb.addEventListener('click',function(){var n=isDark()?'light':'dark';root.setAttribute('data-theme',n);try{localStorage.setItem('theme',n)}catch(e){}sync()});
 sync();
 window.addEventListener('hashchange',show);show();
+document.querySelector('.skip').addEventListener('click',function(e){e.preventDefault();document.getElementById('main').focus()});
 // Tabs (version selector on the Design process page)
 var tabs=[].slice.call(document.querySelectorAll('[role="tab"]'));
 function pick(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;document.getElementById(x.getAttribute('aria-controls')).hidden=!on});t.focus()}
