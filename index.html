@@ -75,6 +75,13 @@ dl.facts dt{font-weight:700}dl.facts dd{margin:0}
 @media (max-width:34rem){dl.facts{grid-template-columns:1fr}}
 footer{max-width:64rem;margin:0 auto;padding:2rem 1.25rem 3rem;color:var(--muted);border-top:1px solid var(--line);font-size:.875rem;line-height:1.5}
 
+.fig{margin:1rem 0 0}
+.fig img{display:block;max-width:100%;height:auto;border:1px solid var(--line)}
+.fig .ph.wide{aspect-ratio:16/9}
+.fig .ph.a2{aspect-ratio:420/594;max-width:36rem}
+.fig img.a2{max-width:36rem}
+figcaption{font-size:.875rem;color:var(--muted);margin-top:.5rem;max-width:68ch}
+
 /* Mobile layout improvements */
 @media (max-width:40rem){
   .brand{
@@ -192,7 +199,7 @@ main:focus{outline:none}
 <span class="chip"><img class="lg-light" src="images/ymca-light.png" alt="YMCA logo"><img class="lg-dark" src="images/ymca-dark.png" alt="YMCA logo"></span>
 </div>
 <nav aria-label="Main"><ul>
-<li><a href="#home">Home</a></li><li><a href="#research">Challenge &amp; research</a></li><li><a href="#process">Design process</a></li><li><a href="#solution">Final solution</a></li><li><a href="#plan">Development plan</a></li><li><a href="#team">Team reflection</a></li>
+<li><a href="#home">Home</a></li><li><a href="#research">Challenge &amp; research</a></li><li><a href="#process">Design process</a></li><li><a href="#solution">Final solution</a></li><li><a href="#plan">Development plan</a></li><li><a href="#team">Team reflection</a></li><li><a href="#other">Other works</a></li>
 <li class="tg"><button type="button" id="theme">Dark mode</button></li>
 </ul></nav>
 </header>
@@ -201,11 +208,10 @@ main:focus{outline:none}
 <!-- ============ PAGE 1: HOME ============ -->
 <section class="view" id="view-home" data-title="Home" aria-labelledby="h-home">
 <h1 id="h-home" tabindex="-1">Removing Friction for Social Connection</h1>
-<p class="lead">Evidence-based layout recommendations for the Laurier Brantford YMCA esports space, tested in a walkable VR prototype.</p>
+<p class="lead">Evidence-based layout recommendations for the Laurier Brantford YMCA esports space, shown in a walkable VR prototype.</p>
 <p class="meta">Team 4sight · UX 600 Human Centred Design · Abraar, Diya, Momin, Renee · Client: Laurier Brantford YMCA · Instructor: John Muñoz · Version: <span class="todo">[final version]</span> · December 3, 2026</p>
 <div class="btns">
 <a class="btn primary" href="#" id="proto-link">Open the VR prototype <span class="todo">[add link]</span></a>
-<a class="btn" href="#solution">See the final solution</a>
 </div>
 <!-- PLACE HERE: hero image. Best option: the top-down layout or the first-person VR view. Add alt text describing the room. -->
 <div class="ph" role="img" aria-label="Placeholder for a hero image of the redesigned room">Hero image: redesigned room (VR view or top-down layout)</div>
@@ -214,8 +220,8 @@ main:focus{outline:none}
 <ul class="stats" aria-label="The project at a glance">
 <li><strong>18–24</strong><span>age of the adults we designed for</span></li>
 <li><strong>1</strong><span>room, redesigned</span></li>
-<li><strong>3</strong><span>rounds of testing</span></li>
-<li><strong>14</strong><span>participants in rounds 1 and 2</span></li>
+<li><strong>2</strong><span>rounds of testing</span></li>
+<li><strong>14</strong><span>participants across both rounds</span></li>
 </ul>
 
 <h2 style="margin-top:3rem">The question</h2>
@@ -248,7 +254,6 @@ main:focus{outline:none}
 <tbody>
 <tr><th scope="row">1</th><td>V0: paper furniture sandbox</td><td>Participants arranged furniture to build an open, welcoming game space</td><td>7, aged 18–24</td></tr>
 <tr><th scope="row">2</th><td>V2: draft 3D model, first-person tour and top-down view</td><td>Semi-structured interviews, seat preference test, wayfinding test</td><td>7 different people, aged 18–24</td></tr>
-<tr><th scope="row">3</th><td>V4: VR with more interactions and the full user flow</td><td>Interaction testing. Planned tasks: look from outside and decide; choose a seat alone; choose a seat with a friend <span class="todo">[confirm tasks]</span></td><td><span class="todo">[n = __]</span></td></tr>
 </tbody></table></div>
 
 <h3>Main insights (Round 2 interviews, n = 7)</h3>
@@ -266,7 +271,7 @@ main:focus{outline:none}
 <h3>Limitations</h3>
 <ul>
 <li>Small campus sample aged 18–24. It does not represent minors, parents, staff or non-members.</li>
-<li>Testing happened in a VR simulation, not the real room.</li>
+<li>Testing used models of the room, not the real room.</li>
 <li>Small groups show patterns, not statistics.</li>
 </ul>
 </section>
@@ -342,7 +347,7 @@ main:focus{outline:none}
 </div>
 <div role="tabpanel" id="panel-v4" aria-labelledby="tab-v4" hidden>
 <h3>V4: Final version (high-fidelity prototype)</h3>
-<dl class="facts"><dt>Date</dt><dd><span class="todo">[date]</span></dd><dt>Status</dt><dd>In progress</dd><dt>Adding</dt><dd>A further render and more interaction options</dd><dt>Participants (Round 3)</dt><dd><span class="todo">[n = __, aged 18–24]</span></dd><dt>Planned tasks</dt><dd>Look from outside and decide; choose a seat alone; choose a seat with a friend <span class="todo">[confirm tasks]</span></dd></dl>
+<dl class="facts"><dt>Date</dt><dd><span class="todo">[date]</span></dd><dt>Status</dt><dd>In progress</dd><dt>Adding</dt><dd>A further render and more interaction options</dd></dl>
 <div class="imgs">
 <!-- PLACE HERE: screenshot of the start point outside the door. -->
 <div class="ph" role="img" aria-label="Placeholder: screenshot: start outside the door">Screenshot: start outside the door</div>
@@ -351,22 +356,10 @@ main:focus{outline:none}
 <!-- PLACE HERE: screenshot of a seat label open. -->
 <div class="ph" role="img" aria-label="Placeholder: screenshot: seat label open">Screenshot: seat label open</div>
 </div>
-<h4>What we learned</h4><p><span class="todo">[Round 3 results: task outcomes, anonymised quotes with permission]</span></p>
-<h4>What changed</h4><p>After Round 3 we make final adjustments, which give the <a href="#solution">final solution</a>. <span class="todo">[what changed]</span></p>
+<h4>What we learned</h4><p>V4 builds on the feedback we received on V3. <span class="todo">[add any new feedback]</span></p>
+<h4>What changed</h4><p>Final adjustments give the <a href="#solution">final solution</a>. <span class="todo">[what changed]</span></p>
 </div>
 
-<h3 style="margin-top:3rem">Feedback sources across all versions</h3>
-<div class="tablewrap" role="region" aria-label="Feedback sources table" tabindex="0">
-<table>
-<thead><tr><th scope="col">Source</th><th scope="col">What we heard</th><th scope="col">What we did</th></tr></thead>
-<tbody>
-<tr><th scope="row">Users</th><td>See insights on the research page</td><td>See changes on the final solution page</td></tr>
-<tr><th scope="row">Client (YMCA)</th><td><span class="todo">[add]</span></td><td><span class="todo">[add]</span></td></tr>
-<tr><th scope="row">Instructor</th><td><span class="todo">[add]</span></td><td><span class="todo">[add]</span></td></tr>
-<tr><th scope="row">Peers</th><td><span class="todo">[add]</span></td><td><span class="todo">[add]</span></td></tr>
-<tr><th scope="row">Secondary research</th><td><span class="todo">[add]</span></td><td><span class="todo">[add]</span></td></tr>
-<tr><th scope="row">Team reflection</th><td><span class="todo">[add]</span></td><td><span class="todo">[add]</span></td></tr>
-</tbody></table></div>
 </section>
 
 <!-- ============ PAGE 4: FINAL SOLUTION ============ -->
@@ -398,7 +391,7 @@ main:focus{outline:none}
 <li><strong>Prototype limits:</strong> <span class="todo">TBD</span></li>
 </ul>
 <h3>Outcomes and remaining limitations</h3>
-<p><span class="todo">[Round 3 results; what is still unsolved: noise, room size, budget]</span></p>
+<p><span class="todo">[What is still unsolved: noise, room size, budget]</span></p>
 </section>
 
 <!-- ============ PAGE 5: DEVELOPMENT PLAN ============ -->
@@ -414,6 +407,36 @@ main:focus{outline:none}
 <h3>How our perspectives shaped the work</h3><p><span class="todo">[add]</span></p>
 <h3>Most important learning</h3><p><span class="todo">[add]</span></p>
 <h3>A question for next time</h3><p><span class="todo">[add]</span></p>
+</section>
+
+<!-- ============ PAGE 7: OTHER WORKS ============ -->
+<!--
+  HOW TO REPLACE A PLACEHOLDER IMAGE
+  1. Put your image file in the images folder, for example images/research-plan.png
+  2. Delete the dashed <div class="ph ..."> line inside the <figure>
+  3. Paste in its place (keep class="a2" for the A2 infographic, remove it for the research plan):
+     <img src="images/research-plan.png" alt="Describe what the image shows in one or two sentences">
+  The alt text is required for accessibility.
+  HOW TO ADD THE "ORIGINAL FILE" LINKS
+  Replace the yellow [add link] text with:
+     <a href="https://YOUR-LINK-HERE" target="_blank" rel="noopener">Open the original file (opens in a new tab)</a>
+-->
+<section class="view" id="view-other" data-title="Other works" aria-labelledby="h-other">
+<h2 id="h-other" tabindex="-1">Other works</h2>
+
+<h3>Research Plan</h3>
+<p>This is our early research plan. <span class="todo">[One or two sentences: what it was for, for example the research questions, the methods, who we planned to talk to.]</span></p>
+<figure class="fig">
+<div class="ph wide" role="img" aria-label="Placeholder for the research plan image">Research plan image</div>
+<figcaption><span class="todo">[Caption: what the image shows and when it was made]</span> Original file: <span class="todo">[add link]</span></figcaption>
+</figure>
+
+<h3 style="margin-top:3rem">Accessibility research</h3>
+<p><span class="todo">[One or two sentences: what this research looked at and what we learned from it.]</span></p>
+<figure class="fig">
+<div class="ph a2" role="img" aria-label="Placeholder for the accessibility research infographic, A2 size">Accessibility research infographic (A2)</div>
+<figcaption><span class="todo">[Caption: what the infographic shows]</span> Original file: <span class="todo">[add link]</span></figcaption>
+</figure>
 </section>
 </main>
 <footer>
