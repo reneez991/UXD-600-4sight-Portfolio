@@ -77,11 +77,12 @@ footer{max-width:64rem;margin:0 auto;padding:2rem 1.25rem 3rem;color:var(--muted
 
 .fig{margin:1rem 0 0}
 .fig img{display:block;max-width:100%;height:auto;border:1px solid var(--line)}
-.fig img.journey{width:100%;max-width:30rem;height:auto;margin-inline:auto;}
+.fig img.journey{width:auto;height:auto;max-width:100%;max-height:32rem;margin-inline:auto}
 .fig .ph.wide{aspect-ratio:16/9}
 .fig .ph.a2{aspect-ratio:420/594;max-width:36rem}
 .fig img.a2{max-width:36rem}
-.fig img.tall{width:100%;max-width:56rem}
+.fig img.tall{width:100%;max-width:36rem;margin-inline:auto}
+.fig video{display:block;width:100%;max-width:48rem;height:auto;border:1px solid var(--line)}
 figcaption{font-size:.875rem;color:var(--muted);margin-top:.5rem;max-width:68ch}
 
 /* Mobile layout improvements */
@@ -214,7 +215,7 @@ main:focus{outline:none}
 <p class="lead">Evidence-based layout recommendations for the Laurier Brantford YMCA esports space, shown in a walkable VR prototype.</p>
 <p class="meta">Team 4sight · UX 600 Human Centred Design · Abraar, Diya, Momin, Renee · Client: Laurier Brantford YMCA · Instructor: John Muñoz · December 3, 2026</p>
 <div class="btns">
-<a class="btn primary" href="#" id="proto-link"><a href="https://framevr.io/hi-ymca-hub">Open the VR prototype</a></a>
+<a class="btn primary" href="https://framevr.io/hi-ymca-hub" target="_blank" rel="noopener" id="proto-link">Open the VR prototype (opens in a new tab)</a>
 </div>
 <!-- PLACE HERE: hero image. Best option: the top-down layout or the first-person VR view. Add alt text describing the room. -->
 <div class="imgs">
@@ -283,14 +284,13 @@ main:focus{outline:none}
 <!-- ============ PAGE 3: DESIGN PROCESS (tabs V0-V4) ============ -->
 <section class="view" id="view-process" data-title="Design process" aria-labelledby="h-process">
 <h2 id="h-process" tabindex="-1">Design process</h2>
-<p>Rather than making assumptions about what an ideal esports space should look like, we wanted to involve the users themselves in the design process that generated V0 through V4 variants. V4 leads to the ultimate solution, and each was reviewed/tested first before the next step.</p>
+<p>Rather than making assumptions about what an ideal esports space should look like, we wanted to involve the users themselves in the design process that generated V0 through V4 variants. Each was reviewed or tested before the next step. V4, our final solution, is on the <a href="#solution">Final solution</a> page.</p>
 
 <div role="tablist" aria-label="Prototype versions">
 <button role="tab" id="tab-v0" aria-controls="panel-v0" aria-selected="true">V0 Paper sandbox</button>
 <button role="tab" id="tab-v1" aria-controls="panel-v1" aria-selected="false" tabindex="-1">V1 Cardboard model</button>
 <button role="tab" id="tab-v2" aria-controls="panel-v2" aria-selected="false" tabindex="-1">V2 Draft 3D model</button>
 <button role="tab" id="tab-v3" aria-controls="panel-v3" aria-selected="false" tabindex="-1">V3 3D model and VR</button>
-<button role="tab" id="tab-v4" aria-controls="panel-v4" aria-selected="false" tabindex="-1">V4 Final version</button>
 </div>
 
 <!-- Each panel follows the same pattern: facts, image slots, what we learned, what changed. Keep the order so versions are easy to compare. -->
@@ -343,12 +343,12 @@ main:focus{outline:none}
 <div role="tabpanel" id="panel-v2" aria-labelledby="tab-v2" hidden>
 <h3>V2: Draft 3D model (User Research and Testing II)</h3>
 <dl class="facts"><dt>Date</dt><dd>NOV 15-20</dd><dt>Purpose</dt><dd>Get further feedback and research before building the mid-fidelity prototype</dd><dt>Participants</dt><dd>7 different people, aged 18–24</dd><dt>Methods</dt><dd>Semi-structured interviews, seat preference test, wayfinding test</dd><dt>Views shown</dt><dd>First-person tour video and top-down view</dd></dl>
-<div class="imgs">
-<div class="video-container">
-<video controls playsinline preload="metadata">
+<figure class="fig">
+<video controls playsinline preload="metadata" aria-label="First-person tour of the draft 3D model">
 <source src="videos/v3-prototype-demo.mp4" type="video/mp4">
 </video>
-</div>
+<figcaption>First-person tour of the draft 3D model.</figcaption>
+</figure>
 <div class="imgs">
 <figure class="fig"><img src="images/v2-space preferences testing.jpg" alt="Testing:space preferences"></figure>
 <figure class="fig"><img src="images/v2-draft 3D model top-down.jpg" alt="Draft 3D model:top-down view"></figure>
@@ -385,8 +385,8 @@ main:focus{outline:none}
 </div>
 <h4>One page design summary</h4>
 <figure class="fig">
-<img class="tall" src="images/v3-one-page-summary.png" alt="This infographic shows the detail of our mid-fi prototype">
-<figcaption>The one page design summary at the V3 stage.</figcaption>
+<a href="images/v3-one-page-summary.png" target="_blank" rel="noopener"><img class="tall" src="images/v3-one-page-summary.png" alt="This infographic shows the detail of our mid-fi prototype"></a>
+<figcaption>The one page design summary at the V3 stage. <a href="images/v3-one-page-summary.png" target="_blank" rel="noopener">Open the full-size summary (opens in a new tab)</a></figcaption>
 </figure>
 <div class="imgs">
 <figure class="fig"><img src="images/v3-rendered 3D model top-down.jpg" alt="Rendered 3D model:top-down view"></figure>
@@ -406,7 +406,10 @@ main:focus{outline:none}
 
 <h4>Prototype flow</h4><p>Below is a short user journey on a busy day, where they observe the space around and choose a seat to their liking before getting a spot for the game area they want to join.</p>
 <div class="imgs">
-<figure class="fig"><img class="journey" src="images/v3-prototype journey.jpg" alt="User journey on a busy day."></figure>
+<figure class="fig">
+<a href="images/v3-prototype journey.jpg" target="_blank" rel="noopener"><img class="journey" src="images/v3-prototype journey.jpg" alt="User journey on a busy day."></a>
+<figcaption>Select the image to open it full size in a new tab.</figcaption>
+</figure>
 </div>
 <h4>Feedback from peers and instructor</h4>
 <ul>
@@ -415,21 +418,6 @@ main:focus{outline:none}
 <li>Concerns about the use of doors near the event area and if it might be disturbed by the layout.</li>
 </ul>
 </div>
-<div role="tabpanel" id="panel-v4" aria-labelledby="tab-v4" hidden>
-<h3>V4: Final version (high-fidelity prototype)</h3>
-<dl class="facts"><dt>Date</dt><dd><span class="todo">[date]</span></dd><dt>Status</dt><dd>In progress</dd><dt>Adding</dt><dd>A further render and more interaction options</dd></dl>
-<div class="imgs">
-<!-- PLACE HERE: screenshot of the start point outside the door. -->
-<div class="ph" role="img" aria-label="Placeholder: screenshot: start outside the door">Screenshot: start outside the door</div>
-<!-- PLACE HERE: screenshot of the observation spot. -->
-<div class="ph" role="img" aria-label="Placeholder: screenshot: observation spot">Screenshot: observation spot</div>
-<!-- PLACE HERE: screenshot of a seat label open. -->
-<div class="ph" role="img" aria-label="Placeholder: screenshot: seat label open">Screenshot: seat label open</div>
-</div>
-<h4>What we learned</h4><p>V4 builds on the feedback we received on V3. <span class="todo">[add any new feedback]</span></p>
-<h4>What changed</h4><p>Final adjustments give the <a href="#solution">final solution</a>. <span class="todo">[what changed]</span></p>
-</div>
-
 </section>
 
 <!-- ============ PAGE 4: FINAL SOLUTION ============ -->
@@ -458,9 +446,10 @@ main:focus{outline:none}
 <li>For noise and echo, acoustic panels on the walls were designed.</li>
 <li>The furniture has been further changed to create comfortable sitting for users during their gaming and resting phases.</li>
 <li>The layout of the sofa in the event area has been oriented as required for event and non-event phases.</li>
+</ul>
 <h3>Prototype flow</h3>
 <p>Below is a short user journey on a busy day, where they observe the space around and choose a seat to their liking before getting a spot for the game area they want to join.</p>
-</ul>
+
 
 <div class="imgs">
 <figure class="fig"><img src="images/v4-layout top-down.jpg" alt="v4 Rendered 3D model:top-down view"></figure>
