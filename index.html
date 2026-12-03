@@ -214,7 +214,7 @@ main:focus{outline:none}
 <p class="lead">Evidence-based layout recommendations for the Laurier Brantford YMCA esports space, shown in a walkable VR prototype.</p>
 <p class="meta">Team 4sight · UX 600 Human Centred Design · Abraar, Diya, Momin, Renee · Client: Laurier Brantford YMCA · Instructor: John Muñoz · December 3, 2026</p>
 <div class="btns">
-<a class="btn primary" href="#" id="proto-link">Open the VR prototype <span class="todo">[add link]</span></a>
+<a class="btn primary" href="#" id="proto-link">Open the VR prototype <a href="https://framevr.io/hi-ymca-hub">click here</a>
 </div>
 <!-- PLACE HERE: hero image. Best option: the top-down layout or the first-person VR view. Add alt text describing the room. -->
 <div class="imgs">
@@ -238,7 +238,7 @@ main:focus{outline:none}
 <ol class="path">
 <li><strong>Outside the door</strong>A first-time visitor looks in before deciding.</li>
 <li><strong>Observation spot</strong>See the whole room without committing.</li>
-<li><strong>Choose a seat</strong>Click a seat to read short facts, then pick one.</li>
+<li><strong>Interact</strong>Click a seat to read short facts, then pick one.</li>
 <li><strong>Confirm</strong>“I’ll sit here” ends the task.</li>
 </ol>
 </section>
@@ -265,11 +265,11 @@ main:focus{outline:none}
 <table>
 <thead><tr><th scope="col">Insight</th><th scope="col">Evidence</th></tr></thead>
 <tbody>
-<tr><th scope="row">People observe first, then decide</th><td>6 of 7 scan a space from outside before entering <span class="todo">[verify]</span></td></tr>
+<tr><th scope="row">People observe first, then decide</th><td>6 of 7 scan a space from outside before entering</td></tr>
 <tr><th scope="row">People want control over exposure</th><td>Even social participants want to join in or step back; being surrounded or watched feels uncomfortable</td></tr>
-<tr><th scope="row">Crowding and blocked paths put people off</th><td>5 of 7 felt cramped or feared bumping into others <span class="todo">[verify]</span></td></tr>
-<tr><th scope="row">The layout offered few low-pressure places</th><td>5 of 7 found it too social <span class="todo">[verify]</span></td></tr>
-<tr><th scope="row">The space should appeal beyond gamers</th><td>4 of 7 suggested board games, spectator seats or refreshments <span class="todo">[verify]</span></td></tr>
+<tr><th scope="row">Crowding and blocked paths put people off</th><td>5 of 7 felt cramped or feared bumping into others</td></tr>
+<tr><th scope="row">The layout offered few low-pressure places</th><td>5 of 7 found it too social</td></tr>
+<tr><th scope="row">The space should appeal beyond gamers</th><td>4 of 7 suggested board games, spectator seats or refreshments</td></tr>
 </tbody></table></div>
 
 <h3>Limitations</h3>
@@ -344,10 +344,13 @@ main:focus{outline:none}
 <h3>V2: Draft 3D model (User Research and Testing II)</h3>
 <dl class="facts"><dt>Date</dt><dd>NOV 15-20</dd><dt>Purpose</dt><dd>Get further feedback and research before building the mid-fidelity prototype</dd><dt>Participants</dt><dd>7 different people, aged 18–24</dd><dt>Methods</dt><dd>Semi-structured interviews, seat preference test, wayfinding test</dd><dt>Views shown</dt><dd>First-person tour video and top-down view</dd></dl>
 <div class="imgs">
-<!-- PLACE HERE: first-person tour screenshot or short captioned video (no autoplay; add captions or a transcript). -->
-<div class="ph" role="img" aria-label="Placeholder: first-person tour screenshot or video">First-person tour screenshot or video</div>
-<figure class="fig"><img src="images/v2-draft 3D model top-down.jpg" alt="Draft 3D model:top-down view"></figure>
+<div class="video-container">
+<video controls playsinline preload="metadata">
+<source src="videos/v3-prototype-demo.mp4" type="video/mp4">
+</video>
+</div>
 <figure class="fig"><img src="images/v2-space preferences testing.jpg" alt="Testing:space preferences"></figure>
+<figure class="fig"><img src="images/v2-draft 3D model top-down.jpg" alt="Draft 3D model:top-down view"></figure>
 </div>
 <h4>TASK I</h4><p>User research was done by conducting semi-structured interviews to analyse how the test participants view a public space in terms of layout, crowd, seating and function.</p>
 <h4>TASK II</h4><p>User testing was then done using either 1 of 2 sample public spaces: a cafe or a student common lounge through chair personality/seat test to understand how individuals naturally approach shared environments, specifically where they choose to position themselves and what influences those decisions.</p>
@@ -428,8 +431,9 @@ main:focus{outline:none}
 <section class="view" id="view-solution" data-title="Final solution" aria-labelledby="h-solution">
 <h2 id="h-solution" tabindex="-1">V4 Final solution (High-fidelity Prototype)</h2>
 <dl class="facts"><dt>Date</dt><dd>DEC 3</dd><dt>What we added</dt><dd>Interactive-rendered prototype.</dd><dt>Software</dt><dd>Blender for render and FRAMEVR for virtual reality execution.</dd><dt>Task</dt><dd>To build a high fidelity prototype as per feedback and design needs.</dd></dl>
-<!-- PLACE HERE: annotated layout image (the one with red labels from the one-page summary). Describe it in the alt text. -->
-<div class="ph" role="img" aria-label="Placeholder: annotated top-down layout">Annotated layout image</div>
+<div class="imgs">
+<figure class="fig"><img src="images/v4-layout-side.jpg" alt="v4 Rendered 3D model:side view"></figure>
+</div>
 <h3>Interaction design elements</h3>
 <ul>
 <li>We have added an event version of the proposed layout in the same space which can be seen by the help of a button so that it helps both clients and users to understand how the space changes for different functions.</li>
@@ -437,11 +441,9 @@ main:focus{outline:none}
 <li>Interactive buttons and spatial labels have been placed on various spaces like VR, PC stations  for users to understand about those spaces and how it functions.</li>
 </ul>
 <div class="imgs">
-<figure class="fig"><img src="images/v4-layout-side.jpg" alt="v4 Rendered 3D model:side view"></figure>
 <figure class="fig"><img src="images/v4-interactive.jpg" alt="v4 Rendered 3D model:interactive"></figure>
 <figure class="fig"><img src="images/v4-event mode.jpg" alt="v4 Rendered 3D model:event mode"></figure>
 <figure class="fig"><img src="images/v4-prototype journey.jpg" alt="v4 Rendered 3D model:event mode"></figure>
-
 </div>
 
 <h3>Additional design features</h3>
@@ -574,7 +576,7 @@ main:focus{outline:none}
 </section>
 </main>
 <footer>
-<p>Participants are anonymised and no identifying details appear here. <span class="todo">[Credit any external images, templates or tools]</span> YMCA logo: property of the YMCA, used for this course project.</p>
+<p>Participants are anonymised and no identifying details appear here. Claude helped set up the website framework. YMCA logo: property of the YMCA, used for this course project.</p>
 </footer>
 
 <script>
