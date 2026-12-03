@@ -82,7 +82,8 @@ footer{max-width:64rem;margin:0 auto;padding:2rem 1.25rem 3rem;color:var(--muted
 .fig .ph.a2{aspect-ratio:420/594;max-width:36rem}
 .fig img.a2{max-width:36rem}
 .fig img.tall{width:100%;max-width:36rem;margin-inline:auto}
-.fig video{display:block;width:100%;max-width:48rem;height:auto;border:1px solid var(--line)}
+.video{position:relative;width:100%;max-width:48rem;aspect-ratio:16/9;border:1px solid var(--line)}
+.video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 figcaption{font-size:.875rem;color:var(--muted);margin-top:.5rem;max-width:68ch}
 
 /* Mobile layout improvements */
@@ -344,10 +345,8 @@ main:focus{outline:none}
 <h3>V2: Draft 3D model (User Research and Testing II)</h3>
 <dl class="facts"><dt>Date</dt><dd>NOV 15-20</dd><dt>Purpose</dt><dd>Get further feedback and research before building the mid-fidelity prototype</dd><dt>Participants</dt><dd>7 different people, aged 18–24</dd><dt>Methods</dt><dd>Semi-structured interviews, seat preference test, wayfinding test</dd><dt>Views shown</dt><dd>First-person tour video and top-down view</dd></dl>
 <figure class="fig">
-<video controls playsinline preload="metadata" aria-label="First-person tour of the draft 3D model">
-<source src="videos/v3-prototype-demo.mp4" type="video/mp4">
-</video>
-<figcaption>First-person tour of the draft 3D model.</figcaption>
+<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/BncIeolwKv0?cc_load_policy=1&amp;rel=0" title="First-person tour of the draft 3D model" loading="lazy" allow="accelerometer; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>
+<figcaption>First-person tour of the draft 3D model. <a href="https://youtu.be/BncIeolwKv0" target="_blank" rel="noopener">Watch on YouTube (opens in a new tab)</a></figcaption>
 </figure>
 <div class="imgs">
 <figure class="fig"><img src="images/v2-space preferences testing.jpg" alt="Testing:space preferences"></figure>
